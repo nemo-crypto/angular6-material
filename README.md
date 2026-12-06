@@ -18,6 +18,10 @@ Angular 21 + Material tutorial with standalone components, Signals, reactive for
 - [教学路线](docs/learning-path.md)
 <!-- END project-discovery -->
 
+## 第一次动手
+
+用下文命令启动项目后，先打开课程管理，新增一条练习记录再刷新。用搜索或筛选核对它是否仍在。想改代码时从 [src/app](src/app/) 中找到页面和状态，完成一个小改动后运行 `npm run check` 验证构建与测试。[学习路线](docs/learning-path.md)
+
 ## 快速开始
 
 Node.js 22.12+，推荐 Node 24。
