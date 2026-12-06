@@ -25,6 +25,12 @@ Angular 21 + Material tutorial with standalone components, Signals, reactive for
 
 [src/app](src/app/) · [学习路线](docs/learning-path.md)
 
+### 比较表单校验和持久化
+
+用空标题提交一次课程表单，再提交 `学习 Angular Signals`。标记完成后刷新页面，并用完成筛选找出该课程。
+
+空标题有校验提示，合法记录在刷新后仍可找到。浏览器测试里可看到两种场景各自的断言。 [查看相关代码或说明](tests/browser/workspace.spec.ts)
+
 ## 快速开始
 
 Node.js 22.12+，推荐 Node 24。
